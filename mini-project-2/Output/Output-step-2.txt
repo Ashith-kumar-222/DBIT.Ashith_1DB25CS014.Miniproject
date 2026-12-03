@@ -1,0 +1,670 @@
+[5 rows x 4 columns]
+
+
++key: ('Saint Vincent and the Grenadines',)
++number: 140
+                                 Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+65694  Saint Vincent and the Grenadines  ...                                         8.771053
+65695  Saint Vincent and the Grenadines  ...                                         9.193341
+65696  Saint Vincent and the Grenadines  ...                                        10.306379
+65697  Saint Vincent and the Grenadines  ...                                        11.878938
+65698  Saint Vincent and the Grenadines  ...                                        12.506001
+
+[5 rows x 4 columns]
+
+
++key: ('Samoa',)
++number: 54
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+65834  Samoa  ...                                         3.442653
+65835  Samoa  ...                                         5.551168
+65836  Samoa  ...                                         9.547545
+65837  Samoa  ...                                        13.212709
+65838  Samoa  ...                                        15.156315
+
+[5 rows x 4 columns]
+
+
++key: ('San Marino',)
++number: 121
+           Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+65888  San Marino  ...                                         0.102600
+65889  San Marino  ...                                         0.806144
+65890  San Marino  ...                                         1.700232
+65891  San Marino  ...                                         2.588456
+65892  San Marino  ...                                         4.054173
+
+[5 rows x 4 columns]
+
+
++key: ('Sao Tome and Principe',)
++number: 55
+                      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66009  Sao Tome and Principe  ...                                         0.000000
+66010  Sao Tome and Principe  ...                                         1.751998
+66011  Sao Tome and Principe  ...                                         4.296704
+66012  Sao Tome and Principe  ...                                         5.467649
+66013  Sao Tome and Principe  ...                                         6.411033
+
+[5 rows x 4 columns]
+
+
++key: ('Saudi Arabia',)
++number: 370
+             Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66064  Saudi Arabia  ...                                         0.428471
+66065  Saudi Arabia  ...                                         0.554269
+66066  Saudi Arabia  ...                                         0.918498
+66067  Saudi Arabia  ...                                         1.217214
+66068  Saudi Arabia  ...                                         1.369427
+
+[5 rows x 4 columns]
+
+
++key: ('Senegal',)
++number: 121
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66434  Senegal  ...                                         0.000000
+66435  Senegal  ...                                         0.000465
+66436  Senegal  ...                                         0.023154
+66437  Senegal  ...                                         0.066562
+66438  Senegal  ...                                         0.122604
+
+[5 rows x 4 columns]
+
+
++key: ('Serbia',)
++number: 237
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66555  Serbia  ...                                         0.103074
+66556  Serbia  ...                                         0.136942
+66557  Serbia  ...                                         0.267051
+66558  Serbia  ...                                         0.656893
+66559  Serbia  ...                                         1.249143
+
+[5 rows x 4 columns]
+
+
++key: ('Seychelles',)
++number: 102
+           Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66792  Seychelles  ...                                         0.000000
+66793  Seychelles  ...                                         1.593206
+66794  Seychelles  ...                                         3.186413
+66795  Seychelles  ...                                         5.576223
+66796  Seychelles  ...                                         8.743518
+
+[5 rows x 4 columns]
+
+
++key: ('Sierra Leone',)
++number: 65
+             Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66894  Sierra Leone  ...                                         0.000000
+66895  Sierra Leone  ...                                         0.128951
+66896  Sierra Leone  ...                                         0.312149
+66897  Sierra Leone  ...                                         0.385281
+66898  Sierra Leone  ...                                         0.455248
+
+[5 rows x 4 columns]
+
+
++key: ('Singapore',)
++number: 666
+          Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+66959  Singapore  ...                                         0.010036
+66960  Singapore  ...                                         0.010956
+66961  Singapore  ...                                         0.011487
+66962  Singapore  ...                                         0.012106
+66963  Singapore  ...                                         0.012761
+
+[5 rows x 4 columns]
+
+
++key: ('Sint Maarten (Dutch part)',)
++number: 52
+                          Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+67625  Sint Maarten (Dutch part)  ...                                        58.425632
+67626  Sint Maarten (Dutch part)  ...                                        61.952423
+67627  Sint Maarten (Dutch part)  ...                                        64.713135
+67628  Sint Maarten (Dutch part)  ...                                        68.911130
+67629  Sint Maarten (Dutch part)  ...                                        75.955220
+
+[5 rows x 4 columns]
+
+
++key: ('Slovakia',)
++number: 76
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+67677  Slovakia  ...                                         0.551049
+67678  Slovakia  ...                                         1.159853
+67679  Slovakia  ...                                         1.853451
+67680  Slovakia  ...                                         2.714776
+67681  Slovakia  ...                                         3.968870
+
+[5 rows x 4 columns]
+
+
++key: ('Slovenia',)
++number: 540
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+67753  Slovenia  ...                                         0.293065
+67754  Slovenia  ...                                         0.372773
+67755  Slovenia  ...                                         0.435461
+67756  Slovenia  ...                                         0.455411
+67757  Slovenia  ...                                         0.543203
+
+[5 rows x 4 columns]
+
+
++key: ('Solomon Islands',)
++number: 56
+                Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+68293  Solomon Islands  ...                                         0.000000
+68294  Solomon Islands  ...                                         0.335691
+68295  Solomon Islands  ...                                         0.445412
+68296  Solomon Islands  ...                                         0.896329
+68297  Solomon Islands  ...                                         0.994527
+
+[5 rows x 4 columns]
+
+
++key: ('Somalia',)
++number: 84
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+68349  Somalia  ...                                         0.660418
+68350  Somalia  ...                                         0.694140
+68351  Somalia  ...                                         0.699201
+68352  Somalia  ...                                         0.703324
+68353  Somalia  ...                                         0.705442
+
+[5 rows x 4 columns]
+
+
++key: ('South Africa',)
++number: 539
+             Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+68433  South Africa  ...                                         0.000000
+68434  South Africa  ...                                         0.003623
+68435  South Africa  ...                                         0.010459
+68436  South Africa  ...                                         0.016695
+68437  South Africa  ...                                         0.024669
+
+[5 rows x 4 columns]
+
+
++key: ('South America',)
++number: 1350
+              Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+68972  South America  ...                                              0.0
+68973  South America  ...                                              0.0
+68974  South America  ...                                              0.0
+68975  South America  ...                                              0.0
+68976  South America  ...                                              0.0
+
+[5 rows x 4 columns]
+
+
++key: ('South Korea',)
++number: 654
+            Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+70322  South Korea  ...                                         0.097247
+70323  South Korea  ...                                         0.101048
+70324  South Korea  ...                                         0.103249
+70325  South Korea  ...                                         0.107513
+70326  South Korea  ...                                         0.236014
+
+[5 rows x 4 columns]
+
+
++key: ('South Sudan',)
++number: 89
+            Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+70976  South Sudan  ...                                         0.000000
+70977  South Sudan  ...                                         0.008593
+70978  South Sudan  ...                                         0.049532
+70979  South Sudan  ...                                         0.058097
+70980  South Sudan  ...                                         0.068051
+
+[5 rows x 4 columns]
+
+
++key: ('Spain',)
++number: 343
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+71065  Spain  ...                                         0.173190
+71066  Spain  ...                                         0.291331
+71067  Spain  ...                                         0.433473
+71068  Spain  ...                                         0.581195
+71069  Spain  ...                                         0.849059
+
+[5 rows x 4 columns]
+
+
++key: ('Sri Lanka',)
++number: 388
+          Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+71408  Sri Lanka  ...                                         0.000000
+71409  Sri Lanka  ...                                         0.023149
+71410  Sri Lanka  ...                                         0.165645
+71411  Sri Lanka  ...                                         0.259050
+71412  Sri Lanka  ...                                         0.418437
+
+[5 rows x 4 columns]
+
+
++key: ('Sudan',)
++number: 43
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+71796  Sudan  ...                                         0.000000
+71797  Sudan  ...                                         0.087321
+71798  Sudan  ...                                         0.129268
+71799  Sudan  ...                                         0.202518
+71800  Sudan  ...                                         0.283956
+
+[5 rows x 4 columns]
+
+
++key: ('Suriname',)
++number: 236
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+71839  Suriname  ...                                         0.000000
+71840  Suriname  ...                                         1.475676
+71841  Suriname  ...                                         1.906215
+71842  Suriname  ...                                         2.206293
+71843  Suriname  ...                                         2.361467
+
+[5 rows x 4 columns]
+
+
++key: ('Sweden',)
++number: 164
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+72075  Sweden  ...                                         0.023629
+72076  Sweden  ...                                         1.267386
+72077  Sweden  ...                                         2.381291
+72078  Sweden  ...                                         3.254612
+72079  Sweden  ...                                         4.213006
+
+[5 rows x 4 columns]
+
+
++key: ('Switzerland',)
++number: 893
+            Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+72239  Switzerland  ...                                         0.000011
+72240  Switzerland  ...                                         0.000034
+72241  Switzerland  ...                                         0.004891
+72242  Switzerland  ...                                         0.007905
+72243  Switzerland  ...                                         0.007916
+
+[5 rows x 4 columns]
+
+
++key: ('Syria',)
++number: 51
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+73132  Syria  ...                                         0.000000
+73133  Syria  ...                                         0.011130
+73134  Syria  ...                                         0.110323
+73135  Syria  ...                                         0.318398
+73136  Syria  ...                                         0.482037
+
+[5 rows x 4 columns]
+
+
++key: ('Taiwan',)
++number: 584
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+73183  Taiwan  ...                                         0.000000
+73184  Taiwan  ...                                         0.006738
+73185  Taiwan  ...                                         0.013740
+73186  Taiwan  ...                                         0.022071
+73187  Taiwan  ...                                         0.030115
+
+[5 rows x 4 columns]
+
+
++key: ('Tajikistan',)
++number: 65
+           Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+73767  Tajikistan  ...                                         0.679900
+73768  Tajikistan  ...                                         0.692550
+73769  Tajikistan  ...                                         0.710522
+73770  Tajikistan  ...                                         0.730714
+73771  Tajikistan  ...                                         0.901325
+
+[5 rows x 4 columns]
+
+
++key: ('Tanzania',)
++number: 36
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+73832  Tanzania  ...                                         0.163409
+73833  Tanzania  ...                                         0.337838
+73834  Tanzania  ...                                         0.470707
+73835  Tanzania  ...                                         0.540859
+73836  Tanzania  ...                                         1.368496
+
+[5 rows x 4 columns]
+
+
++key: ('Thailand',)
++number: 535
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+73868  Thailand  ...                                         0.000000
+73869  Thailand  ...                                         0.000445
+73870  Thailand  ...                                         0.010123
+73871  Thailand  ...                                         0.046868
+73872  Thailand  ...                                         0.075056
+
+[5 rows x 4 columns]
+
+
++key: ('Togo',)
++number: 54
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+74403   Togo  ...                                         0.000000
+74404   Togo  ...                                         0.521676
+74405   Togo  ...                                         1.025616
+74406   Togo  ...                                         1.239370
+74407   Togo  ...                                         1.982992
+
+[5 rows x 4 columns]
+
+
++key: ('Tokelau',)
++number: 8
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+74457  Tokelau  ...                                         0.000000
+74458  Tokelau  ...                                        41.219723
+74459  Tokelau  ...                                        41.868510
+74460  Tokelau  ...                                        83.737020
+74461  Tokelau  ...                                       106.574394
+
+[5 rows x 4 columns]
+
+
++key: ('Tonga',)
++number: 42
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+74465  Tonga  ...                                         2.176997
+74466  Tonga  ...                                         6.392963
+74467  Tonga  ...                                        11.662684
+74468  Tonga  ...                                        17.164669
+74469  Tonga  ...                                        22.571465
+
+[5 rows x 4 columns]
+
+
++key: ('Trinidad and Tobago',)
++number: 458
+                    Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+74507  Trinidad and Tobago  ...                                         0.000000
+74508  Trinidad and Tobago  ...                                         0.029413
+74509  Trinidad and Tobago  ...                                         0.066247
+74510  Trinidad and Tobago  ...                                         0.319335
+74511  Trinidad and Tobago  ...                                         0.874845
+
+[5 rows x 4 columns]
+
+
++key: ('Tunisia',)
++number: 348
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+74965  Tunisia  ...                                         0.000000
+74966  Tunisia  ...                                         0.006131
+74967  Tunisia  ...                                         0.017130
+74968  Tunisia  ...                                         0.021082
+74969  Tunisia  ...                                         0.056612
+
+[5 rows x 4 columns]
+
+
++key: ('Turkey',)
++number: 633
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+75313  Turkey  ...                                         0.000000
+75314  Turkey  ...                                         0.320993
+75315  Turkey  ...                                         0.708319
+75316  Turkey  ...                                         0.777527
+75317  Turkey  ...                                         0.811467
+
+[5 rows x 4 columns]
+
+
++key: ('Turkmenistan',)
++number: 5
+             Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+75946  Turkmenistan  ...                                         0.715693
+75947  Turkmenistan  ...                                        98.752495
+75948  Turkmenistan  ...                                       114.613880
+75949  Turkmenistan  ...                                       180.361800
+75950  Turkmenistan  ...                                       232.026460
+
+[5 rows x 4 columns]
+
+
++key: ('Turks and Caicos Islands',)
++number: 26
+                         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+75951  Turks and Caicos Islands  ...                                         0.000000
+75952  Turks and Caicos Islands  ...                                        52.976955
+75953  Turks and Caicos Islands  ...                                        54.588066
+75954  Turks and Caicos Islands  ...                                        67.060540
+75955  Turks and Caicos Islands  ...                                        78.855000
+
+[5 rows x 4 columns]
+
+
++key: ('Tuvalu',)
++number: 12
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+75977  Tuvalu  ...                                        23.971235
+75978  Tuvalu  ...                                        23.971235
+75979  Tuvalu  ...                                        47.662804
+75980  Tuvalu  ...                                        82.790650
+75981  Tuvalu  ...                                       106.791850
+
+[5 rows x 4 columns]
+
+
++key: ('Uganda',)
++number: 140
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+75989  Uganda  ...                                         0.000000
+75990  Uganda  ...                                         0.002145
+75991  Uganda  ...                                         0.002568
+75992  Uganda  ...                                         0.006005
+75993  Uganda  ...                                         0.009900
+
+[5 rows x 4 columns]
+
+
++key: ('Ukraine',)
++number: 362
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+76129  Ukraine  ...                                         0.000387
+76130  Ukraine  ...                                         0.003260
+76131  Ukraine  ...                                         0.007433
+76132  Ukraine  ...                                         0.007652
+76133  Ukraine  ...                                         0.011949
+
+[5 rows x 4 columns]
+
+
++key: ('United Arab Emirates',)
++number: 375
+                     Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+76491  United Arab Emirates  ...                                         8.067703
+76492  United Arab Emirates  ...                                         8.667151
+76493  United Arab Emirates  ...                                         9.193011
+76494  United Arab Emirates  ...                                         9.962317
+76495  United Arab Emirates  ...                                        10.608855
+
+[5 rows x 4 columns]
+
+
++key: ('United Kingdom',)
++number: 602
+               Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+76866  United Kingdom  ...                                         3.927835
+76867  United Kingdom  ...                                         4.171082
+76868  United Kingdom  ...                                         4.499225
+76869  United Kingdom  ...                                         4.922650
+76870  United Kingdom  ...                                         5.394862
+
+[5 rows x 4 columns]
+
+
++key: ('United States',)
++number: 878
+              Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+77468  United States  ...                                         0.013357
+77469  United States  ...                                         0.014777
+77470  United States  ...                                         0.028797
+77471  United States  ...                                         0.075689
+77472  United States  ...                                         0.156278
+
+[5 rows x 4 columns]
+
+
++key: ('Upper-middle-income countries',)
++number: 1350
+                              Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+78346  Upper-middle-income countries  ...                                              0.0
+78347  Upper-middle-income countries  ...                                              0.0
+78348  Upper-middle-income countries  ...                                              0.0
+78349  Upper-middle-income countries  ...                                              0.0
+78350  Upper-middle-income countries  ...                                              0.0
+
+[5 rows x 4 columns]
+
+
++key: ('Uruguay',)
++number: 681
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+79696  Uruguay  ...                                         0.011354
+79697  Uruguay  ...                                         0.012003
+79698  Uruguay  ...                                         0.545074
+79699  Uruguay  ...                                         0.981152
+79700  Uruguay  ...                                         1.610864
+
+[5 rows x 4 columns]
+
+
++key: ('Uzbekistan',)
++number: 145
+           Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+80377  Uzbekistan  ...                                         0.000000
+80378  Uzbekistan  ...                                         0.100175
+80379  Uzbekistan  ...                                         0.425433
+80380  Uzbekistan  ...                                         0.735448
+80381  Uzbekistan  ...                                         0.960561
+
+[5 rows x 4 columns]
+
+
++key: ('Vanuatu',)
++number: 38
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+80522  Vanuatu  ...                                         0.000000
+80523  Vanuatu  ...                                         0.086245
+80524  Vanuatu  ...                                         0.274707
+80525  Vanuatu  ...                                         1.641852
+80526  Vanuatu  ...                                         2.383561
+
+[5 rows x 4 columns]
+
+
++key: ('Venezuela',)
++number: 26
+          Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+80560  Venezuela  ...                                         0.000000
+80561  Venezuela  ...                                         0.000556
+80562  Venezuela  ...                                         0.043221
+80563  Venezuela  ...                                         0.050413
+80564  Venezuela  ...                                         0.347357
+
+[5 rows x 4 columns]
+
+
++key: ('Vietnam',)
++number: 413
+        Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+80586  Vietnam  ...                                         0.000000
+80587  Vietnam  ...                                         0.000378
+80588  Vietnam  ...                                         0.000524
+80589  Vietnam  ...                                         0.000958
+80590  Vietnam  ...                                         0.001590
+
+[5 rows x 4 columns]
+
+
++key: ('Wallis and Futuna',)
++number: 47
+                  Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+80999  Wallis and Futuna  ...                                        11.181637
+81000  Wallis and Futuna  ...                                        27.736720
+81001  Wallis and Futuna  ...                                        33.840534
+81002  Wallis and Futuna  ...                                        34.544823
+81003  Wallis and Futuna  ...                                        35.318670
+
+[5 rows x 4 columns]
+
+
++key: ('World',)
++number: 1350
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+81046  World  ...                                     0.000000e+00
+81047  World  ...                                     1.043745e-08
+81048  World  ...                                     3.339985e-08
+81049  World  ...                                     4.801229e-08
+81050  World  ...                                     6.262472e-08
+
+[5 rows x 4 columns]
+
+
++key: ('Yemen',)
++number: 47
+      Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+82396  Yemen  ...                                         0.048544
+82397  Yemen  ...                                         0.272271
+82398  Yemen  ...                                         0.513394
+82399  Yemen  ...                                         0.579182
+82400  Yemen  ...                                         0.617052
+
+[5 rows x 4 columns]
+
+
++key: ('Zambia',)
++number: 258
+       Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+82443  Zambia  ...                                         0.000000
+82444  Zambia  ...                                         0.000526
+82445  Zambia  ...                                         0.006530
+82446  Zambia  ...                                         0.010490
+82447  Zambia  ...                                         0.016826
+
+[5 rows x 4 columns]
+
+
++key: ('Zimbabwe',)
++number: 521
+         Entity  ...  Cumulative COVID-19 vaccinations per 100 people
+82701  Zimbabwe  ...                                         0.000243
+82702  Zimbabwe  ...                                         0.008177
+82703  Zimbabwe  ...                                         0.025148
+82704  Zimbabwe  ...                                         0.038054
+82705  Zimbabwe  ...                                         0.070097
+
+[5 rows x 4 columns]
+
+
+             Cumulative COVID-19 vaccinations per 100 people
+Entity                                                      
+Afghanistan                                      4145.292309
+Africa                                          50917.793818
+Albania                                         13982.258417
+Algeria                                           656.144184
+Andorra                                          7333.308201
